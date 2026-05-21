@@ -1,0 +1,18 @@
+{
+  "name": "ink-bound-mp-server",
+  "version": "1.0.0",
+  "description": "Multiplayer relay server for Ink-Bound (rooms, 6-char codes, quick-join matchmaking, 2-10 players).",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.20.1"
+  },
+  "license": "MIT"
+}

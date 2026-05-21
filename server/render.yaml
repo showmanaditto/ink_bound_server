@@ -1,0 +1,11 @@
+# One-click-ish deploy config for Render (https://render.com).
+# In the Render dashboard: New + > Blueprint > point at this repo.
+services:
+  - type: web
+    name: ink-bound-mp
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    healthCheckPath: /health
+    autoDeploy: true
